@@ -20,12 +20,15 @@ Este projeto nasceu de uma necessidade real: centralizar e agilizar o processo d
 ## 🖥️ Preview
 
 ### Desktop
+
 ![Preview Desktop](docs/screenshots/desktop.png)
 
 ### Tablet
+
 ![Preview Tablet](docs/screenshots/tablet.png)
 
 ### Mobile
+
 ![Preview Mobile](docs/screenshots/mobile.png)
 
 ---
@@ -33,6 +36,7 @@ Este projeto nasceu de uma necessidade real: centralizar e agilizar o processo d
 ## ✨ Funcionalidades
 
 ### 🛍️ Loja
+
 - Catálogo completo com busca por nome e filtro por categoria
 - Preço **varejo** e **atacado** exibidos por produto
 - Preço atacado ativado automaticamente pela quantidade mínima de cada produto
@@ -40,6 +44,7 @@ Este projeto nasceu de uma necessidade real: centralizar e agilizar o processo d
 - Layout totalmente responsivo — mobile, tablet e desktop
 
 ### 📱 Pedidos via WhatsApp
+
 - Identificação do cliente por CPF ou CNPJ
 - Clientes já cadastrados têm nome preenchido automaticamente
 - Seleção do vendedor responsável (cada um com seu WhatsApp individual)
@@ -47,6 +52,7 @@ Este projeto nasceu de uma necessidade real: centralizar e agilizar o processo d
 - Campo de observações livre (pagamento, endereço, etc.)
 
 ### ⚙️ Painel Administrativo
+
 - **Dashboard** com resumo geral: produtos, clientes, pedidos e vendedores
 - **Cadastro de produtos** com nome, categoria, unidade, preços, quantidade mínima e emoji
 - **Importação em massa** via arquivo CSV — ideal para grandes catálogos
@@ -54,6 +60,7 @@ Este projeto nasceu de uma necessidade real: centralizar e agilizar o processo d
 - **Lista de clientes** cadastrados automaticamente a cada pedido realizado
 
 ### 📋 Histórico de Pedidos
+
 - Registro completo de todos os pedidos com data, cliente, vendedor e valor
 - Identificação automática de tipo de cliente: atacado ou varejo
 - Status de envio por pedido
@@ -62,14 +69,14 @@ Este projeto nasceu de uma necessidade real: centralizar e agilizar o processo d
 
 ## 🚀 Tecnologias
 
-| Tecnologia | Finalidade |
-|---|---|
-| [React 18](https://react.dev/) | Biblioteca para construção da interface |
-| [Vite 5](https://vitejs.dev/) | Build tool e servidor de desenvolvimento |
-| [CSS Modules](https://github.com/css-modules/css-modules) | Estilização isolada por componente |
-| Context API + useReducer | Gerenciamento de estado global |
-| localStorage | Persistência de dados no navegador |
-| [WhatsApp API (wa.me)](https://wa.me/) | Envio de pedidos formatados |
+| Tecnologia                                                | Finalidade                               |
+| --------------------------------------------------------- | ---------------------------------------- |
+| [React 18](https://react.dev/)                            | Biblioteca para construção da interface  |
+| [Vite 5](https://vitejs.dev/)                             | Build tool e servidor de desenvolvimento |
+| [CSS Modules](https://github.com/css-modules/css-modules) | Estilização isolada por componente       |
+| Context API + useReducer                                  | Gerenciamento de estado global           |
+| localStorage                                              | Persistência de dados no navegador       |
+| [WhatsApp API (wa.me)](https://wa.me/)                    | Envio de pedidos formatados              |
 
 ---
 
@@ -154,10 +161,10 @@ Bucha de banho,Banho,un,3.50,2.20,24,🧽
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **[Seu Nome]**
+Desenvolvido por Matheus Felipe Rocha
 
-[![GitHub](https://img.shields.io/badge/GitHub-seu--usuario-181717?style=flat&logo=github)](https://github.com/seu-usuario)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-seu--perfil-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/seu-perfil)
+[![GitHub](https://img.shields.io/badge/GitHub-seu--usuario-181717?style=flat&logo=github)](https://github.com/MatheusFelipeRocha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-seu--perfil-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/matheus-felipe-042259399?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 
 ---
 
